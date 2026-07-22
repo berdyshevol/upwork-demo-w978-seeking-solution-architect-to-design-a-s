@@ -1,5 +1,10 @@
 # Stack Compass
 
+## Live demo
+
+https://upwork-demo-w978-seeking-solution-a.vercel.app
+
+
 A 6-question intake for a travel-platform backend that produces a weighted, ranked comparison of five candidate stacks — Supabase, Firebase, AWS (serverless), Xano, and Next.js + Managed Postgres — against the client's stated needs (scale, content richness, AI search, booking integrations, team size, and time-to-launch).
 
 ## What it demonstrates
