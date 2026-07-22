@@ -1,0 +1,11 @@
+{
+  "total": 15,
+  "passing": 15,
+  "spec_files": [
+    "tests/intake.spec.ts",
+    "tests/scoring.spec.ts",
+    "tests/diagram-roadmap.spec.ts",
+    "tests/brief-byok.spec.ts",
+    "tests/export-share.spec.ts"
+  ]
+}
